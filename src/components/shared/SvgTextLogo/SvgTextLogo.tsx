@@ -1,51 +1,40 @@
-"use client";
-
-import { memo } from "react";
-import useSvgTextLogo from "./useSvgTextLogo";
-import { cls } from "@/lib/utils";
+import React from 'react';
 
 interface SvgTextLogoProps {
-  logoText: string;
-  adjustHeightFactor?: number;
-  verticalAlign?: "top" | "center";
+  text: string;
   className?: string;
+  [key: string]: any;
 }
 
-const SvgTextLogo = memo<SvgTextLogoProps>(function SvgTextLogo({
-  logoText,
-  adjustHeightFactor,
-  verticalAlign = "top",
-  className = "",
-}) {
-  const { svgRef, textRef, viewBox, aspectRatio } = useSvgTextLogo(logoText, false, adjustHeightFactor);
+const SvgTextLogo: React.FC<SvgTextLogoProps> = ({ text, className = '', ...props }) => {
+  const charWidth = 60;
+  const totalWidth = text.length * charWidth;
+  const viewBoxHeight = 120;
 
   return (
     <svg
-      ref={svgRef}
-      viewBox={viewBox}
-      className={cls("w-full", className)}
-      style={{ aspectRatio: aspectRatio }}
-      preserveAspectRatio="none"
-      role="img"
-      aria-label={`${logoText} logo`}
+      viewBox={`0 0 ${totalWidth} ${viewBoxHeight}`}
+      width={totalWidth}
+      height={viewBoxHeight}
+      className={`text-logo ${className}`}
+      {...props}
     >
-      <text
-        ref={textRef}
-        x="0"
-        y={verticalAlign === "center" ? "50%" : "0"}
-        className="font-bold fill-current"
-        style={{
-          fontSize: "20px",
-          letterSpacing: "-0.02em",
-          dominantBaseline: verticalAlign === "center" ? "middle" : "text-before-edge"
-        }}
-      >
-        {logoText}
-      </text>
+      {text.split('').map((char, index) => (
+        <text
+          key={index}
+          x={index * charWidth + charWidth / 2}
+          y={viewBoxHeight / 2}
+          textAnchor="middle"
+          dominantBaseline="central"
+          fontSize="80"
+          fontWeight="bold"
+          fill="currentColor"
+        >
+          {char}
+        </text>
+      ))}
     </svg>
   );
-});
-
-SvgTextLogo.displayName = "SvgTextLogo";
+};
 
 export default SvgTextLogo;
