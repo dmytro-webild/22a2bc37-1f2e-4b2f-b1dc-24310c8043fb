@@ -26,7 +26,7 @@ export default function LandingPage() {
     >
       <div id="nav" data-section="nav">
         <NavbarLayoutFloatingInline
-          brandName="CbStyling "
+          brandName="CBSTYLING "
           navItems={[
             { name: "Services", id: "features" },
             { name: "Why Us", id: "about" },
