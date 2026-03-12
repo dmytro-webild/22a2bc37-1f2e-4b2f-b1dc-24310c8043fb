@@ -26,7 +26,7 @@ export default function LandingPage() {
     >
       <div id="nav" data-section="nav">
         <NavbarLayoutFloatingInline
-          brandName="CBSTYLING "
+          brandName="CbStyling "
           navItems={[
             { name: "Services", id: "features" },
             { name: "Why Us", id: "about" },
@@ -40,7 +40,7 @@ export default function LandingPage() {
 
       <div id="hero" data-section="hero">
         <HeroCarouselLogo
-          logoText="TINTLUX"
+          logoText="CBSTYLE "
           description="Premium window tinting and ambient lighting for your vehicle. Transform your car's appearance and comfort with professional installations."
           buttons={[
             { text: "View Services", href: "features" },
