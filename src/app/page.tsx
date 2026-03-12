@@ -106,24 +106,24 @@ export default function LandingPage() {
 
       <div id="testimonials" data-section="testimonials">
         <TestimonialCardOne
-          title="What Our Customers Say"
-          description="Real feedback from satisfied car owners who transformed their vehicles with our services"
+          title="Recent Completed Jobs"
+          description=""
           testimonials={[
             {
               id: "1",              name: "Michael Chen",              role: "BMW Owner",              company: "Local Business Owner",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/positive-confident-businessman-posing-outside_74855-1183.jpg",              imageAlt: "satisfied male customer car owner portrait"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AqAEFXw517d75uaoQmUVIPeeVW/uploaded-1773310815706-rextv0uk.jpg",              imageAlt: "satisfied male customer car owner portrait"
             },
             {
               id: "2",              name: "Sarah Johnson",              role: "Mercedes Owner",              company: "Luxury Car Enthusiast",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/thoughtful-young-lady-listening-music-looking-aside_171337-14093.jpg",              imageAlt: "satisfied female customer smiling portrait"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AqAEFXw517d75uaoQmUVIPeeVW/uploaded-1773310891196-rsl750np.jpg",              imageAlt: "satisfied female customer smiling portrait"
             },
             {
               id: "3",              name: "David Martinez",              role: "Tesla Owner",              company: "Tech Executive",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/confident-handsome-middle-aged-entrepreneur_1262-4871.jpg",              imageAlt: "male customer satisfied smiling portrait"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AqAEFXw517d75uaoQmUVIPeeVW/uploaded-1773310921009-a29fma2q.jpg",              imageAlt: "male customer satisfied smiling portrait"
             },
             {
               id: "4",              name: "Emily Rodriguez",              role: "Audi Owner",              company: "Executive",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/smiling-pretty-curly-haired-lady-showing-thumb-up-park_1262-20821.jpg",              imageAlt: "satisfied customer portrait woman smiling"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AqAEFXw517d75uaoQmUVIPeeVW/uploaded-1773310966154-rd1stuvm.jpg",              imageAlt: "satisfied customer portrait woman smiling"
             }
           ]}
           gridVariant="uniform-all-items-equal"
